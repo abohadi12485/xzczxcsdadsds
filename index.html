@@ -1,0 +1,82 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>discord.gg/tk9JDaEr</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://i.pinimg.com/originals/0c/ac/58/0cac582e7aa0d61568af056d0db440b1.gif') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #00ec20;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+        }
+        .image-container img {
+            width: 750px; 
+            height: auto;
+            border: 2px solid #00ec20; 
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 255, 0.7); 
+        }
+        .info {
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #00ec20; 
+            text-shadow: 0px 0px 8px #00ec20, 0px 0px 15px #00ec20, 0px 0px 25px #00ec20; 
+            letter-spacing: 4.5px; 
+            white-space: pre-wrap;
+        }
+        .text {
+            margin-top: 20px;
+            font-size: 3em; 
+            color: #00ec20; 
+            text-shadow: 0px 0px 8px #00ec20, 0px 0px 15px #00ec20, 0px 0px 25px #00ec20; 
+            letter-spacing: 4.5px; 
+        }
+    </style>
+</head>
+<body>
+<iframe 
+  width="00%" 
+  height="66" 
+  scrolling="no" 
+  frameborder="no"
+  allow="autoplay" 
+  src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/user-867366995/erikkk&color=%23ff5500&auto_play=true&hide_related=false&show_comments=false&show_user=false&show_reposts=false&show_teaser=false">
+</iframe>
+    <div class="image-container">
+        <img src="https://cdn.discordapp.com/attachments/1435632770700283924/1436048319209017414/videoframe_2041.png?ex=690e2fb7&is=690cde37&hm=dc1e8b87ed974360238efeb3ad6a7a2cd6231e8688e6b4dd98f9c1cfa5cb95ab&" alt="Discord Image">
+    </div>
+     <div class="text">@#ABUHADI & ABUKHALIFA Log in 
+        السلام عليكم تسجيل دخوللللل
+     </div>
+    <div class="info" id="ip-info">
+        <strong>IP: <span id="ip"></span></strong><br>
+        <span><strong>City:</strong> <span id="city"></span></span><br>
+        <span><strong>Region:</strong> <span id="region"></span></span><br>
+        <span><strong>Country:</strong> <span id="country"></span></span><br>
+        <span><strong>Location:</strong> <span id="loc"></span></span><br>
+        <span><strong>Organization:</strong> <span id="org"></span></span><br>
+        <span><strong>Timezone:</strong> <span id="timezone"></span></span>
+    </div>
+    <div class="text">GG : ABUHADI & ABUKHALIFA IS HERE </div>
+
+    <script>
+         fetch('https://ipinfo.io/json')
+        .then(response => response.json())
+        .then(data => {
+            delete data.readme;
+            const infoDiv = document.getElementById('ip-info');
+            infoDiv.textContent = JSON.stringify(data, null, 2);
+        });
+    </script>
+</body>
+</html>
